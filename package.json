@@ -1,0 +1,1 @@
+{"description":"Wallet / payment-order demo app with bKash/Nagad manual send-money deposit flow and admin verification. NOT a licensed MFS.","engines":{"node":">=18"},"main":"server.js","name":"nagad-bkash-wallet-demo","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
