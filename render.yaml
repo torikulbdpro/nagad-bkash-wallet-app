@@ -1,0 +1,17 @@
+# Wallet Demo - Render Blueprint (free plan).
+# Notes:
+# - Free plan has NO persistent disk: accounts and deposits live in a JSON
+#   file and are lost on restart/redeploy. For real use, switch to a paid
+#   plan with a disk mounted at /var/data and set DATA_DIR=/var/data.
+# - ADMIN_PASSWORD seeds the first admin account only; change it from the
+#   in-app "change password" form right after first login.
+services:
+  - type: web
+    name: nagad-bkash-wallet
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_DIR
+        value: /tmp/data
